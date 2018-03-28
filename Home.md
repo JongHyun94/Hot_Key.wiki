@@ -18,6 +18,6 @@
 * March 29th : Pre-Proposal & Get Feedback
 * March 30th ~  April 4th : Organize Idea
 * April 5th : Final Proposal
-* April 6th ~ May 23rd : Coding & Make Alpha
+* April 6th ~ May 23rd : Coding Application & Make Alpha
 * May 24th : Project Alpha release
-* May 25th ~ June 7th : Adjust pro Ready for Final Presentation
+* May 25th ~ June 7th : Adjust Application Ready for Final Presentation
