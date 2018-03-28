@@ -10,9 +10,9 @@
 * It can inform the feedback through vibrator.
 * We can supply default UI and functions.
 ### 3. Team members & Roles
-* Lee Jong Hyun (201333480)  role : Coding & Desgin 
-* Kang  Ji  Ho  (201433672)  role : Coding &
-* Lee  Suk  Jae (201332086)  role : Coding &
+* Lee Jong Hyun (201333480)  Role : Coding & Desgin 
+* Kang  Ji  Ho  (201433672)  Role : Coding &
+* Lee  Suk  Jae (201332086)  Role : Coding &
 ### 4. Time Line
 * March 12th ~ 28th : Brain Storming for Idea Draft 
 * March 29th : Pre-Proposal & Get Feedback
