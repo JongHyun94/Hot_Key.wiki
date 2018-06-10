@@ -1,7 +1,7 @@
 # Mobile Programing Team Project
-## Title : HOT KEY
+## Title : 워드 도우미
 ### 1. Idea Motivation
-* When we play games, We have some problems to type some buttons to locate far from user's hand.
+* When we tpye the report, We have some problems to type some buttons to locate far from user's hand.
 * There are little ten key keyboard on Laptop for mobility.
 ### 2. Key Feature
 * There are multiple buttons on Smart Phone display.
