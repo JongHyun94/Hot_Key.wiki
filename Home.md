@@ -1,5 +1,7 @@
 # Mobile Programing Team Project
 ## Title : 워드 도우미
+
+# 앱 다운 링크 : '워드 도우미' 확인 - https://play.google.com/store/apps/details?id=com.hotkeytester.android.hotkey
 ### 1. Idea Motivation
 * When we tpye the report, We have some problems to type some buttons to locate far from user's hand.
 * There are little ten key keyboard on Laptop for mobility.
